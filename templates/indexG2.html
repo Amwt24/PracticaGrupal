@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Grupo 2</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+    
+    <style>
+        /* Estilos rápidos para el contenedor del grupo */
+        .group-container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px;
+            text-align: left;
+        }
+        .back-btn {
+            display: inline-block;
+            margin-bottom: 20px;
+            text-decoration: none;
+            color: #555;
+            border: 1px solid #ccc;
+            padding: 5px 15px;
+            border-radius: 4px;
+        }
+        .back-btn:hover {
+            background-color: #f0f0f0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="group-container">
+        <a href="/" class="back-btn">← Volver al Menú Principal</a>
+
+        <header>
+            <h1>Proyecto del Grupo 1</h1>
+            <h3>Tema: [Inserte Título del Proyecto Aquí]</h3>
+        </header>
+
+        <section>
+            <h4>Integrantes:</h4>
+            <ul>
+                <li>Estudiante A</li>
+                <li>Estudiante B</li>
+                <li>Estudiante C</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Descripción del Proyecto</h2>
+            <p>Hola, este es el espacio designado para nuestro grupo. Aquí colocaremos nuestra documentación, iframes o demostración.</p>
+            
+            <div style="background: #eef; padding: 20px; border-radius: 8px;">
+                <p>Aquí va el contenido interactivo o la explicación técnica.</p>
+            </div>
+        </section>
+
+        </div>
+
+</body>
+</html>
